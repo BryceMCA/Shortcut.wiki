@@ -1,4 +1,4 @@
-``# Documentation
+# Documentation
 Not much here yet. Check back for updates!
 
     canvas.log(data[, data])
