@@ -11,9 +11,9 @@ Not much here yet. Check back for updates!
             var a = [0, 1, 2];
             a.each(function (index, element) {
                 canvas.log('a[' + index + ']:', element);
-                // logs`
-                // a[0]: 0`
-                // a[1]: 1`
-                // a[2]: 2`
+                // logs
+                // a[0]: 0
+                // a[1]: 1
+                // a[2]: 2
             });
         
